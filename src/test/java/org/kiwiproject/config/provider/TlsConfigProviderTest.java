@@ -33,7 +33,7 @@ class TlsConfigProviderTest {
     private static final String STORE_TYPE = "JKS";
     private static final String PROTOCOL = "TLSv1.2";
     private static final String SUPPORTED_PROTOCOLS = "TLSv1.2,TLSv1.3";
-    private static final String[] SUPPORTED_PROTOCOLS_ARRAY = new String[] { "TLSv1.2", "TLSv1.3" };
+    private static final String[] SUPPORTED_PROTOCOLS_ARRAY = { "TLSv1.2", "TLSv1.3" };
     private static final String SUPPORTED_CIPHERS = "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256";
     private static final String[] SUPPORTED_CIPHERS_ARRAY = {
             "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
